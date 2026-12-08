@@ -1,0 +1,8 @@
+{
+  "name": "claude-code-workers-ai-starter",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "ai": {"binding": "AI"},
+  "vars": {"AI_MODEL": "@cf/meta/llama-3.2-1b-instruct"}
+}
